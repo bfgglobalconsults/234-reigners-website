@@ -19,8 +19,7 @@ export default function Footer() {
               />
             </div>
             <p className="text-gray-700 text-sm leading-relaxed">
-              An intercultural experience development organisation using intercultural as a pathway
-              to mental wellbeing
+              A community interest organisation using intercultural experience as a pathway to mental wellbeing.
             </p>
           </div>
 
